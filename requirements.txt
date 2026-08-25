@@ -1,0 +1,4 @@
+anthropic
+pyairtable
+requests
+python-dotenv
